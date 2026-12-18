@@ -126,6 +126,28 @@ export const staticProjects = [
     },
     demo: "https://lading-page-consturccion.vercel.app/",
     demoText: "Ver Web"
+  },
+  {
+    id: 7,
+    title: "MAREA BRAVA",
+    description: "Web de demostración para una cevichería y barra marina: carta digital con precios, platos estrella y reserva de mesa de prueba.",
+    technologies: ["Next.js", "React", "TypeScript"],
+    type: "web",
+    category: "Landing Page",
+    status: "Completado",
+    icon: "FaUtensils",
+    features: [
+      "Carta completa con buscador y categorías",
+      "Carta compartible por QR, enlace y WhatsApp",
+      "Vitrina interactiva de platos estrella",
+      "Formulario de reserva de demostración"
+    ],
+    metrics: {
+      platos: "24",
+      categorías: "6"
+    },
+    demo: "https://cevicheria-olive.vercel.app/",
+    demoText: "Ver Web"
   }
 ];
 
