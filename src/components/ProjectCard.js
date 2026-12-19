@@ -1,12 +1,13 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FaGithub, FaCode, FaDatabase, FaBrain, FaChartLine, FaRocket, FaCog, FaMobileAlt, FaUtensils, FaCar, FaUserCheck, FaLayerGroup, FaHome } from 'react-icons/fa';
+import { FaGithub, FaCode, FaDatabase, FaBrain, FaChartLine, FaRocket, FaCog, FaMobileAlt, FaUtensils, FaCar, FaUserCheck, FaLayerGroup, FaHome, FaDumbbell } from 'react-icons/fa';
 
 // Icon mapping from string to component
 const iconMap = {
   'FaBrain': FaBrain,
   'FaHome': FaHome,
   'FaUtensils': FaUtensils,
+  'FaDumbbell': FaDumbbell,
   'FaCar': FaCar,
   'FaUserCheck': FaUserCheck,
   'FaCode': FaCode,

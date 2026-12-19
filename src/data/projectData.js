@@ -148,6 +148,28 @@ export const staticProjects = [
     },
     demo: "https://cevicheria-olive.vercel.app/",
     demoText: "Ver Web"
+  },
+  {
+    id: 8,
+    title: "HÉRCULES",
+    description: "Web de demostración para un gimnasio en Chiclayo: mensualidades con y sin entrenador, horarios y contacto directo por WhatsApp.",
+    technologies: ["React", "TypeScript", "Vite"],
+    type: "web",
+    category: "Landing Page",
+    status: "Completado",
+    icon: "FaDumbbell",
+    features: [
+      "Comparación de planes y mensualidades",
+      "Horario de sala con estado abierto o cerrado",
+      "Inscripción y consultas por WhatsApp",
+      "Ubicación con enlace a Google Maps"
+    ],
+    metrics: {
+      páginas: "5",
+      planes: "2"
+    },
+    demo: "https://web-gimnasio-seven.vercel.app/",
+    demoText: "Ver Web"
   }
 ];
 
