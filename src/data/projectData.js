@@ -170,6 +170,28 @@ export const staticProjects = [
     },
     demo: "https://web-gimnasio-seven.vercel.app/",
     demoText: "Ver Web"
+  },
+  {
+    id: 9,
+    title: "HOSPEDAJE EMELY",
+    description: "Web de demostración para un hospedaje con varias sedes en Perú: elige ciudad y fechas, compara habitaciones y precios, y arma tu reserva.",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    type: "web",
+    category: "Landing Page",
+    status: "En Proceso",
+    icon: "FaBed",
+    features: [
+      "Búsqueda por sede, fechas y personas",
+      "Comparación de habitaciones y precios",
+      "Pedido de reserva paso a paso",
+      "Página propia para cada sede"
+    ],
+    metrics: {
+      sedes: "7",
+      habitaciones: "4 tipos"
+    },
+    demo: "https://landing-page-hotel-tan.vercel.app/",
+    demoText: "Ver Web"
   }
 ];
 
